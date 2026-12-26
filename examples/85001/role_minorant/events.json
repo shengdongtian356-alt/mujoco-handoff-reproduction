@@ -1,0 +1,114 @@
+[
+  {
+    "time": 2.0,
+    "type": "selection_computing",
+    "candidate": 6,
+    "ready_at": 10.0
+  },
+  {
+    "time": 10.0,
+    "type": "candidate_selected",
+    "candidate": 6,
+    "anchors": [
+      1,
+      2,
+      4
+    ],
+    "slot": [
+      -24.0,
+      9.0
+    ]
+  },
+  {
+    "time": 10.0,
+    "type": "transfer_started",
+    "candidate": 6
+  },
+  {
+    "time": 28.7,
+    "type": "member_released",
+    "vehicle": 5,
+    "replacement": 6
+  },
+  {
+    "t": 0.0,
+    "type": "camera_detection",
+    "vehicle": 4,
+    "hazard": 1
+  },
+  {
+    "t": 0.0,
+    "type": "camera_detection",
+    "vehicle": 8,
+    "hazard": 1
+  },
+  {
+    "t": 0.0,
+    "type": "camera_detection",
+    "vehicle": 9,
+    "hazard": 1
+  },
+  {
+    "t": 0.2,
+    "type": "shared_detection",
+    "vehicle": 0,
+    "source": 4,
+    "hazard": 1
+  },
+  {
+    "t": 0.2,
+    "type": "shared_detection",
+    "vehicle": 1,
+    "source": 4,
+    "hazard": 1
+  },
+  {
+    "t": 0.2,
+    "type": "shared_detection",
+    "vehicle": 2,
+    "source": 4,
+    "hazard": 1
+  },
+  {
+    "t": 0.2,
+    "type": "shared_detection",
+    "vehicle": 3,
+    "source": 4,
+    "hazard": 1
+  },
+  {
+    "t": 0.2,
+    "type": "shared_detection",
+    "vehicle": 5,
+    "source": 4,
+    "hazard": 1
+  },
+  {
+    "t": 0.2,
+    "type": "shared_detection",
+    "vehicle": 6,
+    "source": 4,
+    "hazard": 1
+  },
+  {
+    "t": 0.2,
+    "type": "shared_detection",
+    "vehicle": 7,
+    "source": 4,
+    "hazard": 1
+  },
+  {
+    "t": 0.2,
+    "type": "shared_detection",
+    "vehicle": 10,
+    "source": 4,
+    "hazard": 1
+  },
+  {
+    "t": 0.2,
+    "type": "shared_detection",
+    "vehicle": 11,
+    "source": 4,
+    "hazard": 1
+  }
+]

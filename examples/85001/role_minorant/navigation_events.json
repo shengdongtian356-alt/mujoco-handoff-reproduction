@@ -1,0 +1,24 @@
+[
+  {
+    "time": 0.0,
+    "vehicle": 6,
+    "kind": "route_replanned",
+    "hazard": 0,
+    "reason": "causal hazard report",
+    "remaining": 8.9774527908951
+  },
+  {
+    "time": 0.0,
+    "vehicle": 8,
+    "kind": "route_replanned",
+    "hazard": 1,
+    "reason": "causal hazard report",
+    "remaining": 15.090318418342072
+  },
+  {
+    "time": 23.9,
+    "vehicle": 8,
+    "kind": "obstacle_passed",
+    "hazard": 1
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "seed": 85001,
+  "family": "nominal",
+  "mode": "role_minorant",
+  "scenario_hash": "4a074d84af7c73ab280cd77f9bae1a192d77524f3b56790c14e9ebeb0e2c0010",
+  "status": "success",
+  "success": true,
+  "release_time": 28.7,
+  "deadline": 32.0,
+  "departed": true,
+  "candidate": 6,
+  "anchors": [
+    1,
+    2,
+    4
+  ],
+  "min_support": 0.05278184824433275,
+  "min_clearance": 1.5288030912640904,
+  "min_hazard_gap": 1.1206318860389464,
+  "max_formation_error": 0.24901253218354713,
+  "max_post_error": 0.5312247519567409,
+  "post_good_duration": 36.35000000000007,
+  "violations": {
+    "collision": 0,
+    "hazard": 0,
+    "speed": 0,
+    "wheel_angle": 0,
+    "wheel_rate": 0,
+    "power": 0,
+    "lateral": 0,
+    "friction": 0,
+    "road": 0,
+    "grade": 0,
+    "roll": 0,
+    "roughness": 0,
+    "support": 0
+  },
+  "peak": {
+    "speed": 2.787499125709119,
+    "wheel_angle": 0.5132656093238191,
+    "wheel_rate": 0.34306295782339596,
+    "power": 2749.875374485627,
+    "lateral": 0.7481332152479836,
+    "friction": 0.22573511066548796,
+    "grade": 0.027524257814544213,
+    "roll": 0.034039009383834216,
+    "roughness": 0.000768125494584937
+  },
+  "energy_j": [
+    10590.039908654055,
+    11425.71023393396,
+    14353.098480911367,
+    14342.51330678119,
+    18494.606617454407,
+    17575.568196280085,
+    22844.248226136366,
+    17378.021450486143,
+    20400.97562247017,
+    15623.161491236087,
+    11391.514807639578,
+    8070.343722095242
+  ],
+  "planning_cpu_s": [
+    1.0921914999489672
+  ],
+  "replans": 0,
+  "wall_s": 119.28833389998181,
+  "service_progress_m": {
+    "7": 57.83790268446504,
+    "8": 55.12448602128048,
+    "9": 57.64315234222475,
+    "10": 56.42008735311533,
+    "11": 57.641278611721624
+  },
+  "longest_service_stop_s": {
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0
+  },
+  "mission_units": 6,
+  "quorum_ok": true,
+  "topology_success": true,
+  "service_ok": true,
+  "service_goal_progress_m": 34.36393678131116,
+  "navigation_events": [
+    {
+      "time": 0.0,
+      "vehicle": 6,
+      "kind": "route_replanned",
+      "hazard": 0,
+      "reason": "causal hazard report",
+      "remaining": 8.9774527908951
+    },
+    {
+      "time": 0.0,
+      "vehicle": 8,
+      "kind": "route_replanned",
+      "hazard": 1,
+      "reason": "causal hazard report",
+      "remaining": 15.090318418342072
+    },
+    {
+      "time": 23.9,
+      "vehicle": 8,
+      "kind": "obstacle_passed",
+      "hazard": 1
+    }
+  ],
+  "fleet_progress_m": 57.242813085718765,
+  "fleet_progress_fraction": 0.999468951127572,
+  "progress_profile": null,
+  "fleet_progress_ok": true,
+  "admission_declared": true,
+  "false_accept": false,
+  "predicted_release": 25.5,
+  "prediction_error_s": 3.1999999999999993,
+  "certification_unavailable_samples": 18,
+  "engine": "MuJoCo",
+  "mujoco_version": "3.10.0",
+  "actual_dynamics_steps": 52000,
+  "contact_acceleration_bound": 4.0,
+  "queries": 98,
+  "budget_overruns": 18,
+  "accepted_queries": 80,
+  "peak_ground_acceleration": 1.7518357285396124,
+  "microstep_peaks": {
+    "acceleration": 1.7518357285396124,
+    "power": 2750.073982875395,
+    "wheel_angle": 0.5132802680076498,
+    "wheel_rate": 0.34345264430703426,
+    "speed": 2.790808184474519,
+    "lateral": 0.8286357041032482,
+    "unexpected_contacts": 0
+  },
+  "native_contacts_min": 51,
+  "native_microstep_violations": {
+    "power": false,
+    "wheel_angle": false,
+    "wheel_rate": false,
+    "speed": false,
+    "lateral": false,
+    "unexpected_contacts": false
+  },
+  "conditional_acceleration_assumption_observed": true,
+  "sampled_task_success": true
+}
